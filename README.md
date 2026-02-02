@@ -1,6 +1,9 @@
 🎬 IMDB Sentiment Analyzer
 A deep learning-powered web application that predicts whether a movie review is Positive or Negative using a Recurrent Neural Network (RNN) trained on the IMDB dataset.
-Show Image
+
+🚀 Live Demo
+👉 Click here to try the app: ujjwal-rnn.streamlit.app
+
 🌟 Features
 
 Real-time Sentiment Analysis: Instantly classify movie reviews as positive or negative
@@ -9,8 +12,6 @@ Visual Feedback: Sentiment meter showing prediction confidence
 Deep Learning Powered: Uses SimpleRNN architecture with 128-dimensional embeddings
 Pre-trained Model: Trained on 25,000 IMDB movie reviews
 
-🚀 Live Demo
-Visit the live application: ujjwal-rnn.streamlit.app
 📸 Screenshots
 The application features:
 
@@ -52,33 +53,29 @@ Setup Instructions
 
 Clone the repository
 
-bash   git clone <your-repository-url>
-   cd imdb-sentiment-analyzer
+bashgit clone <repository-url>
+cd imdb-sentiment-analyzer
 
 Create a virtual environment (recommended)
 
-bash   python -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
+bashpython -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
 
 Install dependencies
 
-bash   pip install -r requirements.txt
+bashpip install -r requirements.txt
 
 Ensure model file is present
 
 The trained model simple_rnn_imdb.h5 should be in the project root directory
 
-
 Run the application
 
-bash   streamlit run main.py
+bashstreamlit run main.py
 
 Access the app
 
 Open your browser and navigate to http://localhost:8501
-
-
-
 📁 Project Structure
 imdb-sentiment-analyzer/
 │
@@ -90,7 +87,7 @@ imdb-sentiment-analyzer/
 ├── simplernn.ipynb         # Notebook for model training
 ├── prediction.ipynb        # Notebook for testing predictions
 │
-└── README.md              # Project documentation
+└── README.md               # Project documentation
 🎯 How to Use
 
 Open the application in your web browser
@@ -106,9 +103,13 @@ Visual sentiment meter
 
 Example Reviews
 Positive Review:
+
 This movie was fantastic! The acting was great and the plot was thrilling.
+
 Negative Review:
+
 Terrible movie. Poor acting and boring storyline. Complete waste of time.
+
 📊 Model Performance
 The model was trained on the IMDB dataset containing:
 
@@ -159,10 +160,10 @@ Issue: Model file not found
 Solution: Ensure simple_rnn_imdb.h5 is in the project root directory
 Issue: TensorFlow compatibility errors
 Solution: Install the exact version specified in requirements.txt
-pip install tensorflow==2.15.0
+bashpip install tensorflow==2.15.0
 Issue: Port already in use
 Solution: Run Streamlit on a different port
-streamlit run main.py --server.port 8502
+bashstreamlit run main.py --server.port 8502
 👨‍💻 Author
 Ujjwal Kumar Ray
 
@@ -179,13 +180,13 @@ Streamlit for the amazing web framework
 
 🔮 Future Enhancements
 
- Add support for neutral sentiment
- Implement attention mechanisms
- Add batch prediction for multiple reviews
- Export prediction history
- Multi-language support
- Model comparison feature (LSTM vs GRU vs SimpleRNN)
- Real-time training metrics visualization
+Add support for neutral sentiment
+Implement attention mechanisms
+Add batch prediction for multiple reviews
+Export prediction history
+Multi-language support
+Model comparison feature (LSTM vs GRU vs SimpleRNN)
+Real-time training metrics visualization
 
 📞 Contact & Support
 For questions, issues, or suggestions:
